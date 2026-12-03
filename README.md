@@ -95,7 +95,7 @@ ifconfig
 Network connectivity was tested using:
 
 ```bash
-ping -c 4 [TARGET-IP]
+ping -c 4 192.168.153.129
 ```
 
 **Screenshot 04: Kali Linux IP Address**
@@ -118,7 +118,7 @@ Nmap was used to identify the FTP service running on the target machine.
 Command:
 
 ```bash
-nmap -sV -p 21 [TARGET-IP]
+nmap -sV -p 21 192.168.153.129
 ```
 
 The scan was used to determine whether port 21 was open and identify the FTP service.
