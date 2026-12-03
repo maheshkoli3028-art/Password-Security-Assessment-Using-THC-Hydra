@@ -127,27 +127,7 @@ The scan was used to determine whether port 21 was open and identify the FTP ser
 
 <img width="1035" height="528" alt="image" src="https://github.com/user-attachments/assets/ca01cc80-b64d-48f2-ac2f-73bf24a831b6" />
 
-
-## 8. FTP Service Verification
-
-The FTP service status was checked on Metasploitable 2.
-
-```bash
-sudo service vsftpd status
-```
-
-If required, the service was started using:
-
-```bash
-sudo service vsftpd start
-```
-
-**Screenshot 08: FTP Service Status**
-
-<img width="1035" height="528" alt="image" src="https://github.com/user-attachments/assets/c2837fae-1d5e-4bce-97b8-3de48580b8dc" />
-
-
-## 9. Creating a Custom Password List
+## 8. Creating a Custom Password List
 
 A project directory was created in Kali Linux.
 
@@ -177,12 +157,12 @@ The password list was verified using:
 cat passwords.txt
 ```
 
-**Screenshot 09: Creating the Custom Password List**
+**Screenshot 08: Creating the Custom Password List**
 
 <img width="1035" height="528" alt="image" src="https://github.com/user-attachments/assets/316d3ca4-21d5-4498-ae93-df62fca6185f" />
 
 
-## 10. Hydra Command Implementation
+## 9. Hydra Command Implementation
 
 The following command was used for the authorized FTP password audit:
 
@@ -203,11 +183,11 @@ hydra -l msfadmin -P passwords.txt -t 2 -V ftp://[TARGET-IP]
 | -V | Displays attempted login details |
 | ftp:// | Specifies FTP protocol |
 
-**Screenshot 10: Hydra Command Execution**
+**Screenshot 9: Hydra Command Execution**
 
-[INSERT SCREENSHOT HERE]
+<img width="1035" height="528" alt="image" src="https://github.com/user-attachments/assets/0bd59aa2-013c-4997-869d-46b668f4d4ce" />
 
-## 11. Hydra Assessment Results
+## 10. Hydra Assessment Results
 
 Hydra was executed against the FTP service in the isolated virtual lab.
 
@@ -225,11 +205,11 @@ The tool tested the custom password candidates against the authorized test accou
 | Number of Candidates | 4 |
 | Authentication Result | 21][ftp] host: 192.168.153.129   login: msfadmin   password: msfadmin |
 
-**Screenshot 11: Hydra Authentication Audit Results**
+**Screenshot 10: Hydra Authentication Audit Results**
 
 <img width="1035" height="528" alt="image" src="https://github.com/user-attachments/assets/0881b63d-347e-4500-9aab-fb7e1b181bad" />
 
-## 12. Result Analysis
+## 11. Result Analysis
 
 The assessment demonstrated how dictionary-based password auditing works.
 
@@ -241,7 +221,7 @@ This practical exercise demonstrates that weak or default passwords can expose n
 
 The results should be interpreted only in the context of the authorized lab environment.
 
-## 13. Security Recommendations
+## 12. Security Recommendations
 
 The following security measures can help improve authentication security:
 
@@ -254,7 +234,7 @@ The following security measures can help improve authentication security:
 7. Implement multi-factor authentication where supported.
 8. Regularly audit authentication security.
 
-## 14. Learning Outcomes
+## 13. Learning Outcomes
 
 After completing this project, I gained practical knowledge of:
 
@@ -267,7 +247,7 @@ After completing this project, I gained practical knowledge of:
 - Understanding the importance of strong passwords.
 - Performing authorized security testing in a virtual lab.
 
-## 15. Conclusion
+## 14. Conclusion
 
 This project demonstrated the practical use of THC Hydra in Kali Linux for password security assessment.
 
